@@ -1,0 +1,53 @@
+# ==============================================================================
+# ASIS 1 - Automotive & Smart Assistant Platform (.gitignore)
+# ==============================================================================
+
+# Environment & Secrets (NEVER commit real API keys!)
+.env
+*.env.local
+*.key
+*.pem
+
+# Databases & Runtime State
+*.db
+*.sqlite
+*.sqlite3
+asis_local.db*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Flutter / Dart
+asis_app/.dart_tool/
+asis_app/.flutter-plugins
+asis_app/.flutter-plugins-dependencies
+asis_app/.packages
+asis_app/build/
+asis_app/.idea/
+asis_app/windows/flutter/ephemeral/
+asis_app/linux/flutter/ephemeral/
+asis_app/macos/Flutter/ephemeral/
+*.iml
+
+# Generated Demo Audio & Large Local Model Weights
+*.mp3
+*.wav
+models/
+external_repos/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

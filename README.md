@@ -368,4 +368,4 @@ Before pushing to GitHub or a public fork:
 - All API keys (`GEMINI_API_KEY`, `SPOTIFY_*`) have been stripped from source code (`backend/app/core/config.py`) and local `.env` templates.
 - `.gitignore` strictly excludes `.env`, SQLite runtime databases (`*.db`), cached bytecode, build directories, and generated audio files (`*.mp3`).
 - Configuration endpoints (`GET /api/v1/system/config`) return **masked key previews only** and never expose raw tokens over HTTP responses.
-- Always rotate any previously shared development keys in your [Google AI Studio](https://aistudio.google.com/) dashboard before publishing a public repository.
+- Always rotate any previously shared development keys in your [Google AI Studio](https://aistudio.google.com/) dashboard before publishing a public repository....
